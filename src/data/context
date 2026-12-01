@@ -6,19 +6,20 @@ Professional Philosophy:
 I enjoy building high-impact, user-centric software applications, particularly in mobile development, AI integration, and full-stack SaaS. I have extensive experience in hackathons (placing 2nd at cuHacking 2025 for community impact with Ride Along) and founding a mobile startup (Gropad).
 
 Technical Competencies & Stack Preferences:
-- Languages I write: TypeScript/JavaScript, Python, C#, Dart (Flutter), Java, Ruby, Swift, C/C++, PHP, SQL, HTML/CSS.
-- Frameworks I use: React.js, Next.js, Flutter, .NET, Ruby on Rails, Node.js, Express.js, Flask, Vue.js, TensorFlow, PyTorch.
+- Languages I write: TypeScript/JavaScript, Python, C#, Dart (Flutter), Java, Ruby, Rust, Swift, C/C++, PHP, SQL, HTML/CSS.
+- Frameworks I use: React.js, Next.js, Flutter, .NET, Ruby on Rails, Node.js, Express.js, Flask, Vue.js, Tauri, TensorFlow, PyTorch.
 - Databases & Tools: Supabase, PostgreSQL, MongoDB, Git, Docker, AWS (S3, ECS, Lambda, Amplify), Firebase (FCM), Microsoft Azure, GCP.
 - AI Platforms: Google Gemini API (including Gemini 1.5/2.0 Flash), TensorFlow, PyTorch, ElevenLabs (voice cloning).
 
 Core Experiences & Achievements:
-- At Shopify (Software Engineer Intern, Co-op, May 2026 – Aug 2026), I worked on Sidekick, Shopify's AI commerce assistant on the App-Gen platform team. I used Ruby on Rails on the backend and a reactive TypeScript/React/Preact Signals frontend. I built a non-intrusive screenshot tool capturing web routes in offscreen sandboxed containers to give Sidekick visual understanding, and developed a UI Judge evaluation critic to score and assess AI-generated apps.
+- At Shopify (Software Engineer Intern, Co-op, May 2026 – Aug 2026), I shipped 14 features and improvements to Sidekick, Shopify's AI commerce assistant, on the App-Gen platform team. I used Ruby on Rails on the backend and a reactive TypeScript/React/Preact Signals frontend. I built a non-intrusive screenshot tool capturing web routes in offscreen sandboxed containers generating webp images in under 1s to give Sidekick visual understanding, and developed a UI Judge evaluation critic to score and assess AI-generated apps.
 - At Magnet Forensics (Software Engineer Intern, Co-op, Sep 2025 – Dec 2025), I developed token-based role-based access control for M1 Hub Storage, building fail-safe UI logic in React and TypeScript. I also implemented a C#/.NET logging utility for the Desktop Storage Uploader to compress and export JSON logs, and worked in a cross-functional Agile team.
-- At Keel Minds (Software Engineer Intern, Co-op, Apr 2025 – Aug 2025), I migrated legacy Flutter UI to modular, reusable widgets on a patient application serving 111,000+ users, supporting web accessibility. I also wrote Node.js backend routes and SQL queries.
+- At Keel Minds (Software Engineer Intern, Co-op, Apr 2025 – Aug 2025), I migrated 20+ legacy Flutter UI elements to modular, reusable widgets on a patient application serving 111,000+ users, supporting web accessibility. I also wrote Node.js backend routes and SQL queries.
 - At Wouessi Digital (Software Developer Intern, Feb 2025 – Apr 2025), I integrated authentication and PostgreSQL storage into corporate portal using React, TypeScript, and Vue.js. I also built a Tender Discovery platform using MongoDB and AWS S3/Lambda, containerizing microservices with Docker and CI/CD.
-- Gropad Inc.: I founded Gropad and built Ping, a cross-platform mobile app matching people in schools and cities by needs and wants using natural language and smart context (Flutter, Supabase, FCM, TypeScript serverless functions, Stripe, and MVVM design patterns).
+- Gropad Inc.: I founded Gropad and built Ping, a cross-platform mobile app matching people in schools and cities by needs and wants using natural language and smart context, with 1000+ users (Flutter, Supabase, FCM, TypeScript serverless functions, Stripe, and MVVM design patterns).
 - Projects & Hackathons:
-  - Screendial (September 2026): A native desktop copilot using Rust, Tauri v2, and TypeScript. Implemented hardware-accelerated screen capture in <15ms, screen overlays, highlight tools with 2D coordinates, and interactive cards for checklist steps/snippets.
+  - Manuscript (November 2026): A real-time collaborative screenwriting notebook and mood-board platform (React, TypeScript) with classic script-page rendering, embedded media references, reusable characters/elements, and an AI agent that reads projects, validates ideas, drafts material and audits for inconsistencies. Live at https://manuscript-sand.vercel.app/
+  - Screendial (September 2026): A native desktop copilot using Rust, Tauri v2, and TypeScript. Architected a three-layer multimodal pipeline (fast routing model for skill selection, multimodal planner, 5-way parallel tool execution with per-tool timeouts). Built an eval harness across 6 apps (150 requests) reaching 99% skill selection accuracy and up to 95% tool-planning accuracy. Also implemented hardware-accelerated screen capture in <15ms, screen overlays, highlight tools, and interactive cards.
   - Gemini Groceries & Recipe (June 2025): MERN stack, Gemini AI, SerpAPI, deployed on AWS Amplify.
   - Patheon AI (July 2025): Physics research lab app using Next.js, ElevenLabs, and Gemini 2.0 Flash.
   - ASL Translation Software (November 2024): CNN on TensorFlow/Keras and OpenCV translating ASL.

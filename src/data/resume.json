@@ -5,9 +5,9 @@
       "company": "Shopify",
       "date": "May 2026 – Aug 2026",
       "bullets": [
-        "Contributed on Sidekick, Shopify's AI commerce assistant, on the App-Gen platform team supporting AI app generation using Ruby on Rails backend and a reactive frontend powered by TypeScript, React, and Preact Signals.",
-        "Built a non-intrusive screenshot tool that captures and rasterizes Shopify web routes in offscreen sandboxed containers to generate cropped or full webp images of users’ apps, to provide Sidekick a visual understanding of app layouts.",
-        "Developed a UI Judge evaluation critic to score and assess AI-generated apps, against human-annotated benchmarks, to give live feedback and improve App-Gen agent performance in real time."
+        "Shipped 14 features and improvements to Sidekick, Shopify's AI commerce assistant, on the app generation platform using Ruby on Rails backend and a TypeScript, React, and Preact Signals frontend.",
+        "Built a non-intrusive screenshot tool that captures and rasterizes Shopify web routes in offscreen sandboxed containers to generate webp images of users’ apps in under 1s, giving Sidekick visual context of app layouts.",
+        "Contributed on a UI Judge evaluation critic for scoring and assessing AI-generated apps, against human-annotated benchmarks, to give live feedback and improve App-Gen agent performance in real time."
       ],
       "links": [
         {
@@ -27,7 +27,7 @@
       "company": "Magnet Forensics",
       "date": "Sep 2025 – Dec 2025",
       "bullets": [
-        "Developed token-based role-based access control for M1 Hub Storage, building fail-safe UI logic in React and TypeScript to handle network delays securely.",
+        "Developed role-based access control for M1 Hub Storage using users token, building fail-safe UI logic in React and TypeScript to handle network delays securely.",
         "Implemented a C#/.NET logging utility for the Desktop Storage Uploader to compress and export JSON application logs, validating edge cases via Vitest and MSW.",
         "Worked in a cross-functional Agile team of software developers, UI/UX designers, and product managers to refine Jira tickets, participate in code reviews, and discuss upcoming technologies and architectural improvements."
       ],
@@ -44,7 +44,7 @@
       "company": "Keel Minds",
       "date": "Apr 2025 – Aug 2025",
       "bullets": [
-        "Migrated legacy Flutter UI to newer, modular, and reusable widgets from design, on a patient application serving 111,000+ users, providing web accessibility support and improving testability.",
+        "Migrated 20+ legacy Flutter UI elements to newer and reusable widgets from our design team, on a patient application serving 111,000+ users, providing web accessibility support and improving testability.",
         "Contributed to backend routes in Node.js and wrote SQL queries to manage records of care provider/client sessions."
       ],
       "links": [
@@ -56,11 +56,11 @@
       ]
     },
     {
-      "title": "Founder, Lead Dev",
+      "title": "Founder, Lead Software Developer",
       "company": "Ping",
-      "date": "November 2024 – Present",
+      "date": "Nov 2024 – Present",
       "bullets": [
-        "Built a cross-platform mobile app for matching people in schools and cities based on needs, wants and desires, using natural language with context intelligence; used Flutter and Supabase for frontend, database, authentication and media storage.",
+        "Built a cross-platform mobile app for matching people in schools and cities based on their needs and wants, using natural language with 1000+ users; used Flutter and Supabase for frontend, database, authentication and media storage.",
         "Featured listing of goods, businesses, events, in-app messaging, and 2 serverless algorithms for background matching.",
         "Used Firebase Cloud Messaging (FCM) tokens, deployed TypeScript serverless functions, Stripe APIs, and other modern frameworks, to support deep linking, push notifications, two-step verification, and payment processing.",
         "Adopted standard SWE practices for iterative and collaborative builds using git, MVVM design pattern, and database security with sanitized API and webhook invocations."
@@ -68,7 +68,7 @@
       "links": [
         {
           "name": "Website",
-          "url": "https://gropad.com",
+          "url": "https://ping.gropad.com/",
           "icon": "<svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"></path><polyline points=\"15 3 21 3 21 9\"></polyline><line x1=\"10\" y1=\"14\" x2=\"21\" y2=\"3\"></line></svg>"
         },
         {
@@ -88,21 +88,36 @@
       "company": "Wouessi Digital",
       "date": "February 2025 – April 2025",
       "bullets": [
-        "Integrated authentication and PostgreSQL storage into a corporate portal web application using React, TypeScript, and Vue.js.",
+        "Integrated authentication and PostgreSQL storage into a corporate portal web application using TypeScript, and Vue.js.",
         "Developed a Tender Discovery platform using MongoDB and AWS S3/Lambda, packaging the microservices into Docker containers with integrated CI/CD."
       ]
     }
   ],
   "projects": [
     {
+      "title": "Manuscript",
+      "subtitle": "Collaborative Creative Writing Studio | React, TypeScript",
+      "date": "Nov 2026",
+      "bullets": [
+        "Built a real-time, collaborative screenwriting notebook and mood-board platform with classic script-page rendering, supporting media embedded references, reusable characters & elements, and other assets for creative teams.",
+        "Implemented an AI agent that reads projects, validates ideas, drafts material and audits work for errors and inconsistencies."
+      ],
+      "links": [
+        {
+          "name": "Website",
+          "url": "https://manuscript-sand.vercel.app/",
+          "icon": "<svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"></path><polyline points=\"15 3 21 3 21 9\"></polyline><line x1=\"10\" y1=\"14\" x2=\"21\" y2=\"3\"></line></svg>"
+        }
+      ]
+    },
+    {
       "title": "Screendial",
       "subtitle": "Native Desktop Copilot | Rust, TypeScript, Tauri v2",
-      "date": "September 2026",
+      "date": "Sep 2026",
       "bullets": [
-        "Developed an agentic desktop voice assistant that overlays directly on your screen to guide you through complex desktop or web software workflows with supporting tools and skills for different scenarios.",
-        "Used Tauri v2 and Rust to perform hardware-accelerated screen capture in <15ms, with TypeScript for on-screen interface.",
-        "Built a highlight tool that draws a bounding red box around specific UI elements on-screen such as buttons and menus, using normalized 2D coordinates, relative to the user's monitor resolution.",
-        "Implemented a tool that renders interactive UI cards over the screen, such as checklist steps, copyable code snippets, or info cards, to provide extra guidance along model results."
+        "Developed an agentic desktop copilot that overlays on users’ screen to guide through complex software workflows with supporting tools and skills for different scenarios.",
+        "Architected a three-layer multimodal pipeline using a fast-routing model for skill/app-guide selection, a multimodal planner over text and display inputs, and a 5-way parallel tool execution with per-tool timeouts to prevent tail-latency stalls.",
+        "Built an evaluation harness for routing, skill and tool selection across 6 apps (150 requests), achieving 99% skill selection accuracy with per-app tool-planning accuracy of up to 95%."
       ],
       "links": [
         {
@@ -185,16 +200,17 @@
       "items": [
         "Java",
         "Python",
+        "SQL",
         "JavaScript",
-        "HTML/CSS3",
-        "Swift",
+        "HTML/CSS",
         "Ruby",
         "Dart",
         "C#",
         "C/C++",
         "TypeScript",
         "PHP",
-        "SQL"
+        "Rust",
+        "Swift"
       ]
     },
     {
@@ -208,7 +224,8 @@
         "Node.js",
         "React.js",
         "Express.js",
-        "Flask"
+        "Flask",
+        "Tauri"
       ]
     },
     {
